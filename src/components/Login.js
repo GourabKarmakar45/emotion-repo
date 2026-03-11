@@ -72,11 +72,11 @@ const Login = () => {
           </div>
         )}
 
-        <div className="demo-credentials">
+        {/* <div className="demo-credentials">
           <p>Demo Credentials:</p>
-          <p>Email: emma@example.com</p>
-          <p>Password: password123</p>
-        </div>
+          {/* <p>Email: emma@example.com</p>
+          <p>Password: password123</p> 
+        </div> */}
         
         <form onSubmit={handleLogin}>
           <div className="form-group">
